@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="TommyHomes Lender — clear guidance for your home financing journey.">
+<title>TommyHomes Lender | Your Dream Home. Our Priority.</title>
+<style>
+:root{--navy:#102746;--navy2:#17385f;--gold:#c9a45c;--cream:#f7f5f0;--ink:#182536;--muted:#657386;--line:#e6e2d9;--shadow:0 18px 55px rgba(16,39,70,.12)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Arial,sans-serif;color:var(--ink);line-height:1.6}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,90%);margin:auto}
+.top{background:var(--navy);color:#e9edf3;font-size:13px;padding:8px 0}.top .wrap{display:flex;justify-content:space-between;gap:18px}
+.nav{background:#fff;position:sticky;top:0;z-index:10;border-bottom:1px solid #eee}.navin{height:82px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:11px;font-weight:850;letter-spacing:.04em;color:var(--navy);line-height:1.1}.brand small{display:block;font-size:10px;letter-spacing:.2em;color:var(--gold);margin-top:5px}
+.mark{width:43px;height:43px;border:2px solid var(--gold);border-radius:12px;display:grid;place-items:center;color:var(--navy);font-size:24px}
+.links{display:flex;align-items:center;gap:29px;font-size:14px;font-weight:650}.links a:hover{color:#a77e36}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 21px;border-radius:5px;background:var(--gold);color:#142945;font-weight:800;border:0;cursor:pointer;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.04)}.btn.dark{background:var(--navy);color:white}
+.hero{background:linear-gradient(90deg,rgba(9,29,54,.94),rgba(9,29,54,.74) 52%,rgba(9,29,54,.2)),url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=2000&q=85') center/cover;min-height:620px;display:flex;align-items:center;color:white}
+.hero-content{max-width:660px;padding:85px 0}.eyebrow{color:var(--gold);font-weight:800;text-transform:uppercase;letter-spacing:.18em;font-size:12px}
+.hero h1{font-family:Georgia,serif;font-size:clamp(42px,6vw,68px);line-height:1.07;margin:18px 0}.hero p{font-size:18px;color:#e2e8ef;max-width:550px;margin:0 0 30px}
+.actions{display:flex;gap:13px;flex-wrap:wrap}.outline{border:1px solid rgba(255,255,255,.7);color:white;background:transparent}
+.trust{background:var(--cream);padding:23px 0}.trustin{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:var(--navy);font-size:14px;font-weight:700}.trust span:before{content:'✓';color:#a77e36;margin-right:9px}
+.section{padding:86px 0}.center{text-align:center;max-width:720px;margin:0 auto 42px}.center h2,.split h2{font: bold clamp(32px,4vw,44px)/1.15 Georgia,serif;color:var(--navy);margin:12px 0}.center p,.muted{color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.card{border:1px solid var(--line);border-radius:10px;padding:28px;background:white;box-shadow:0 8px 30px rgba(20,40,60,.04)}
+.ico{width:48px;height:48px;border-radius:10px;background:#f5efe3;color:#9b7638;display:grid;place-items:center;font-size:23px}.card h3{color:var(--navy);margin:17px 0 8px}.card p{color:var(--muted);font-size:15px;margin:0}
+.split{background:var(--cream)}.splitin{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:center}.photo{min-height:440px;border-radius:12px;background:url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1100&q=85') center/cover;box-shadow:var(--shadow)}
+.checks{padding:0;list-style:none}.checks li{margin:12px 0;color:#435064}.checks li:before{content:'✓';color:#a77e36;font-weight:900;margin-right:12px}
+.calc{background:var(--navy);color:white;border-radius:14px;padding:34px;box-shadow:var(--shadow)}.calc h3{font:30px Georgia,serif;margin:0 0 8px}.calc p{color:#d5dfeb}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:15px}.field label{display:block;font-size:13px;margin:0 0 6px;color:#e5eaf0}.field input,.field select,.field textarea{width:100%;padding:13px;border:1px solid #d8dce3;border-radius:5px;font:inherit;background:#fff;color:#182536}
+.result{background:#203f64;border:1px solid #45617f;border-radius:8px;padding:18px;margin-top:18px}.result strong{display:block;color:var(--gold);font-size:30px}.fine{font-size:12px;color:#c5d0dc}
+.contact{background:#fff}.contactgrid{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px}.formbox{padding:28px;border:1px solid var(--line);border-radius:10px;box-shadow:var(--shadow)}.formbox .field label{color:var(--ink)}.formbox .fields{margin-bottom:14px}.formbox textarea{min-height:110px;resize:vertical}.formbox .btn{margin-top:15px}
+footer{background:#0b1e35;color:#dce4ed;padding:45px 0 22px}.foot{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}.foot p{color:#aebdcd;max-width:390px}.copy{border-top:1px solid #29415c;margin-top:30px;padding-top:18px;color:#9eafc1;font-size:13px}
+.mobile{display:none}
+@media(max-width:800px){.links{display:none}.mobile{display:block}.hero{min-height:560px}.cards{grid-template-columns:1fr}.splitin,.contactgrid{grid-template-columns:1fr;gap:30px}.photo{min-height:300px}.section{padding:65px 0}.top .wrap{justify-content:center}.top .wrap span:last-child{display:none}}
+@media(max-width:520px){.fields{grid-template-columns:1fr}.navin{height:72px}.hero h1{font-size:43px}.trustin{display:grid;grid-template-columns:1fr 1fr}.calc{padding:23px}}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap"><span>Thoughtful guidance for your home financing journey</span><span>Personal service • Clear next steps</span></div></div>
+<header class="nav"><div class="wrap navin">
+<a class="brand" href="#"><span class="mark">⌂</span><span>TOMMYHOMES<small>LENDER</small></span></a>
+<nav class="links"><a href="#services">Solutions</a><a href="#about">About</a><a href="#calculator">Calculator</a><a href="#contact">Contact</a><a class="btn" href="#contact">Start a conversation</a></nav>
+<a class="btn mobile" href="#contact">Contact us</a></div></header>
+<main>
+<section class="hero"><div class="wrap"><div class="hero-content"><div class="eyebrow">A clearer path to homeownership</div><h1>Your dream home.<br>Our priority.</h1><p>Make your next move with confidence. Explore home-financing options and get straightforward guidance at every step.</p><div class="actions"><a class="btn" href="#contact">Explore your options</a><a class="btn outline" href="#services">Discover our services</a></div></div></div></section>
+<div class="trust"><div class="wrap trustin"><span>Guidance built around you</span><span>Clear, helpful information</span><span>Support through each step</span><span>Home financing made simpler</span></div></div>
+<section class="section" id="services"><div class="wrap"><div class="center"><div class="eyebrow">How we can help</div><h2>Financing that moves with your goals</h2><p>Whether you are buying your first home or considering your next chapter, start with a conversation about the options that may fit your needs.</p></div>
+<div class="cards"><article class="card"><div class="ico">⌂</div><h3>Home purchase</h3><p>Understand the steps involved in financing a home purchase and prepare for the decisions ahead.</p></article>
+<article class="card"><div class="ico">↗</div><h3>Refinancing guidance</h3><p>Explore whether refinancing may make sense for your circumstances, goals and current loan terms.</p></article>
+<article class="card"><div class="ico">▤</div><h3>First-time buyers</h3><p>Get familiar with common mortgage terms, documentation and the home-buying process.</p></article></div></div></section>
+<section class="section split" id="about"><div class="wrap splitin"><div class="photo" role="img" aria-label="Bright contemporary home interior"></div><div><div class="eyebrow">The TommyHomes approach</div><h2>Good decisions start with clear information.</h2><p class="muted">Home financing can feel complicated. Our goal is to make the process easier to understand, with helpful conversations and clear explanations so you can decide what is right for you.</p><ul class="checks"><li>Understand your possible financing paths</li><li>Know which questions to ask along the way</li><li>Prepare for the next step with confidence</li></ul><a class="btn dark" href="#contact">Talk with our team</a></div></div></section>
+<section class="section" id="calculator"><div class="wrap"><div class="center"><div class="eyebrow">Plan with confidence</div><h2>Explore an estimated monthly payment</h2><p>Use this simple calculator for an illustrative principal-and-interest estimate. It is not a loan offer or quote.</p></div>
+<div class="calc"><h3>Mortgage payment calculator</h3><p>Adjust the figures to see how loan size, interest and term affect the estimate.</p><div class="fields">
+<div class="field"><label for="price">Home price ($)</label><input id="price" type="number" min="0" value="400000"></div>
+<div class="field"><label for="down">Down payment ($)</label><input id="down" type="number" min="0" value="80000"></div>
+<div class="field"><label for="rate">Annual interest rate (%)</label><input id="rate" type="number" min="0" max="30" step=".01" value="6.5"></div>
+<div class="field"><label for="years">Loan term</label><select id="years"><option value="30">30 years</option><option value="20">20 years</option><option value="15">15 years</option><option value="10">10 years</option></select></div></div>
+<div class="result"><span>Estimated monthly principal &amp; interest</span><strong id="payment">$2,023</strong><span class="fine" id="loantext">Based on an estimated loan amount of $320,000.</span></div>
+<p class="fine">Estimate excludes taxes, homeowners insurance, mortgage insurance, HOA fees, closing costs and other expenses. Actual rates, terms and eligibility vary by lender and borrower.</p></div></div></section>
+<section class="section contact" id="contact"><div class="wrap contactgrid"><div><div class="eyebrow">Let's talk</div><h2 style="font: bold 42px/1.1 Georgia,serif;color:var(--navy)">Your next chapter starts with a conversation.</h2><p class="muted">Tell us a little about what you are looking for. We will help you identify useful next steps.</p><p><strong>TommyHomes Lender</strong><br><span class="muted">Home financing guidance</span></p><p><strong>Email:</strong> <a href="mailto:homestommy600@gmail.com">homestommy600@gmail.com</a><br><strong>Phone:</strong> <a href="tel:+16402863570">+1 640-286-3570</a></p></div>
+<form class="formbox" id="leadform"><div class="fields"><div class="field"><label for="name">Full name</label><input id="name" required placeholder="Your name"></div><div class="field"><label for="email">Email address</label><input id="email" type="email" required placeholder="you@example.com"></div><div class="field"><label for="phone">Phone (optional)</label><input id="phone" type="tel" placeholder="Your phone number"></div><div class="field"><label for="interest">I'm interested in</label><select id="interest"><option>Buying a home</option><option>Refinancing</option><option>First-time buyer guidance</option><option>Other</option></select></div></div>
+<div class="field"><label for="message">How can we help?</label><textarea id="message" placeholder="Share a little about your goals"></textarea></div><button class="btn dark" type="submit">Prepare inquiry email</button><p class="fine" style="color:#657386">This form opens your email app with your inquiry. It does not submit or store personal information on this website.</p></form></div></section>
+</main>
+<footer><div class="wrap"><div class="foot"><div><a class="brand" href="#" style="color:white"><span class="mark" style="color:white">⌂</span><span style="color:white">TOMMYHOMES<small>LENDER</small></span></a><p>Your dream home. Our priority. Clear information and thoughtful guidance for your home financing journey.</p></div><div><strong>Explore</strong><p><a href="#services">Solutions</a><br><a href="#about">About us</a><br><a href="#calculator">Calculator</a><br><a href="#contact">Contact</a></p></div></div><div class="copy">© <span id="year"></span> TommyHomes Lender. All rights reserved. Website information is educational and does not constitute a loan commitment, rate quote, or financial advice. Financing is subject to lender review and approval.</div></div></footer>
+<script>
+const money=n=>new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0}).format(n);
+function calc(){const price=Math.max(0,Number(document.getElementById('price').value)||0),down=Math.max(0,Number(document.getElementById('down').value)||0),rate=Math.max(0,Number(document.getElementById('rate').value)||0)/1200,months=Number(document.getElementById('years').value)*12,loan=Math.max(0,price-down);const p=rate===0?loan/months:loan*rate/(1-Math.pow(1+rate,-months));document.getElementById('payment').textContent=money(p);document.getElementById('loantext').textContent='Based on an estimated loan amount of '+money(loan)+'.'}
+['price','down','rate','years'].forEach(id=>document.getElementById(id).addEventListener('input',calc));calc();document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('leadform').addEventListener('submit',e=>{e.preventDefault();const subject=encodeURIComponent('TommyHomes Lender website inquiry');const body=encodeURIComponent('Name: '+document.getElementById('name').value+'\\nEmail: '+document.getElementById('email').value+'\\nPhone: '+document.getElementById('phone').value+'\\nInterest: '+document.getElementById('interest').value+'\\nMessage: '+document.getElementById('message').value);window.location.href='mailto:homestommy600@gmail.com?subject='+subject+'&body='+body;});
+</script>
+</body></html>
